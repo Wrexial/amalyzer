@@ -70,3 +70,11 @@ Requires Node >= 22.6. There is no build step locally: imports must keep the
   allowed in `fixed` window mode.
 - WCL server cache (in `src/wcl/client.ts`) is scoped by client id/token and
   bounded; browser cache lives in `localStorage` with a versioned prefix.
+
+## Auto-commit & push to GitHub
+
+- After completing any task or change in this repo, automatically commit your work and push it to GitHub (`origin`, current branch, normally `main`).
+- Before committing, run the relevant tests/build/lint checks (see above) and make sure they pass.
+- Stage only the files you changed. Never commit ignored/generated output, `.env*` or secrets.
+- Use a clear, concise commit message describing the change.
+- If the push fails (credentials, network, rejected branch), leave the commit in place and report the failure so the user can resolve it.
